@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavya | Full Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Kavya, a Full Stack Developer specializing in Java, Spring Boot, React, and cloud deployments based in Bengaluru.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Sky Canvas Image Layer -->
+  <div class="sky-canvas-bg"></div>
+
+  <!-- Header / Navigation (Matches exactly the layout of the video) -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="header-left">
+        <a href="#" class="brand-logo">Kavya</a>
+        <nav class="nav-links">
+          <a href="#about" class="nav-item">About</a>
+          <a href="#skills" class="nav-item">Solutions</a>
+          <a href="#projects" class="nav-item">Projects</a>
+          <a href="#contact" class="nav-item">Contact</a>
+        </nav>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="btn-start-free" id="resume-btn" style="border-radius: 50px; padding: 6px 16px;">Resume.pdf</a>
+        <a href="#contact" class="btn-start-free" style="border-radius: 50px; padding: 6px 16px; margin-left: var(--spacing-12); background: transparent; color: var(--color-cloud-white); border: 1px solid rgba(255,255,255,0.3);">Contact Me</a>
+        <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x1="20" y1="12" y2="12"></line><line x1="4" x1="20" y1="6" y2="6"></line><line x1="4" x1="20" y1="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-menu">
+    <nav class="mobile-nav-links">
+      <a href="#about" class="mobile-nav-item">About</a>
+      <a href="#skills" class="mobile-nav-item">Solutions</a>
+      <a href="#projects" class="mobile-nav-item">Projects</a>
+      <a href="#contact" class="mobile-nav-item">Contact</a>
+      <a href="#" class="btn-start-free" style="margin-top: var(--spacing-16); text-align: center; border-radius: 50px;">Resume.pdf</a>
+    </nav>
+  </div>
+
+  <main class="page-container">
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-cursive animate-fade-in">Precision engineering. Full stack scale.</h1>
+        <a href="#projects" class="btn-get-air">Explore Work</a>
+      </div>
+
+      <!-- Overlapping Stack Cards from the Video -->
+      <div class="hero-stack-container">
+        <div class="photo-stack" id="hero-photo-stack">
+          <div class="photo-card card-1">
+            <img src="assets/hero_sketch.png" alt="Bengaluru Sketch Detail">
+            <div class="card-caption">Bengaluru, IN</div>
+          </div>
+          <div class="photo-card card-2">
+            <div class="code-snippet-card">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <pre><code>@RestController
+@RequestMapping("/api")
+public class App {
+  // Spring Boot
+}</code></pre>
+            </div>
+            <div class="card-caption">Robust Java Backend</div>
+          </div>
+          <div class="photo-card card-3">
+            <div class="react-logo-card">
+              <svg viewBox="-11.5 -10.23174 23 20.46348" width="100" height="100">
+                <circle cx="0" cy="0" r="2.05" fill="#2b7fff"/>
+                <g stroke="#2b7fff" stroke-width="1" fill="none">
+                  <ellipse rx="11" ry="4.2"/>
+                  <ellipse rx="11" ry="4.2" transform="rotate(60)"/>
+                  <ellipse rx="11" ry="4.2" transform="rotate(120)"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card-caption">Modern React UI</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Segmented Tab bar from the bottom of the hero in the video -->
+      <div class="segmented-control-container">
+        <div class="segmented-control">
+          <button class="segment-btn active" data-target="backend">Backend Ops</button>
+          <button class="segment-btn" data-target="frontend">Frontend UX</button>
+          <button class="segment-btn" data-target="cloud">Cloud Deploy</button>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Huge Display Section from the video -->
+    <section class="display-headline-section">
+      <div class="card-3d-container" id="slogan-3d-card">
+        <div class="card-3d-body frosted-card">
+          <div class="card-3d-item item-title" data-z="80">
+            <h2 class="compressed-display-title">BUILD IT ONCE.</h2>
+            <h2 class="compressed-display-title">RUN IT EVERYWHERE.</h2>
+          </div>
+          <div class="card-3d-item item-desc font-tnt" data-z="40">
+            <span>Hover to experience 3D perspective depth</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section-simple frosted-card tilt-card-3d" style="margin: var(--spacing-48) 0; padding: var(--spacing-32); border-radius: 20px;">
+      <span class="location-tag font-tnt" style="color: var(--color-action-blue); font-weight: 700; font-size: var(--text-caption); letter-spacing: 0.1em;">BENGALURU, IN</span>
+      <h3 class="card-heading" style="font-size: var(--text-heading); color: var(--color-cloud-white); margin-top: var(--spacing-8); margin-bottom: var(--spacing-16);">Precision Engineering. Scalable Systems.</h3>
+      <p style="color: rgba(255,255,255,0.85); line-height: 1.6; font-size: var(--text-body);">
+        I am a full stack web developer specializing in the Java ecosystem. Based in the tech hub of Bengaluru, India, I build robust backend APIs using Spring Boot, deploy containers using Docker and Kubernetes, and craft beautiful responsive interfaces using HTML5, CSS selector grids, and React.
+      </p>
+    </section>
+
+    <!-- Skills Section (Exact Layout of Screenshot) -->
+    <section id="skills" class="skills-section-unified" style="margin: var(--spacing-48) 0;">
+      <div class="skills-split-layout">
+        <!-- Left Column: Core Competency Cards -->
+        <div class="skills-left-col">
+          <div class="skill-large-card frosted-card tilt-card-3d">
+            <h4 class="skill-card-title">Canvas &mdash; React Client</h4>
+            <p class="skill-card-desc">Make it once. Run it everywhere. Fluid browser layout systems crafted using React components, modular structures, and responsive media controls.</p>
+          </div>
+          <div class="skill-large-card frosted-card tilt-card-3d">
+            <h4 class="skill-card-title">Conversational REST APIs</h4>
+            <p class="skill-card-desc">Predictable transactions and secure endpoints. Spring Boot controllers tied to entity schemas using Hibernate ORM for structured database operations.</p>
+          </div>
+          <div class="skill-large-card frosted-card tilt-card-3d">
+            <h4 class="skill-card-title">Deploy Sync &mdash; DevOps</h4>
+            <p class="skill-card-desc">Autonomic clustering. Packaging code structures inside Docker containers, managed locally and orchestrated via Kubernetes.</p>
+          </div>
+        </div>
+
+        <!-- Right Column: Tech Stack Grids -->
+        <div class="skills-right-col">
+          <!-- Frontend Stack -->
+          <div class="skill-small-card frosted-card tilt-card-3d">
+            <h4 class="stack-card-title">Frontend Stack</h4>
+            <ul class="stack-items font-tnt">
+              <li><span class="icon">⚛</span> React.js</li>
+              <li><span class="icon">⚡</span> JavaScript</li>
+              <li><span class="icon">🔥</span> HTML5</li>
+              <li><span class="icon">🎨</span> Vanilla CSS</li>
+            </ul>
+          </div>
+          <!-- Backend Stack -->
+          <div class="skill-small-card frosted-card tilt-card-3d">
+            <h4 class="stack-card-title">Backend Stack</h4>
+            <ul class="stack-items font-tnt">
+              <li><span class="icon">☕</span> Java SE</li>
+              <li><span class="icon">🌱</span> Spring Boot</li>
+              <li><span class="icon">🧱</span> Hibernate</li>
+              <li><span class="icon">🔌</span> JDBC API</li>
+            </ul>
+          </div>
+          <!-- Databases -->
+          <div class="skill-small-card frosted-card tilt-card-3d">
+            <h4 class="stack-card-title">Databases</h4>
+            <ul class="stack-items font-tnt">
+              <li><span class="icon">🐬</span> MySQL</li>
+              <li><span class="icon">🍃</span> MongoDB</li>
+              <li><span class="icon">📊</span> SQL Query</li>
+              <li><span class="icon">🗂</span> Schemas</li>
+            </ul>
+          </div>
+          <!-- DevOps & Arch -->
+          <div class="skill-small-card frosted-card tilt-card-3d">
+            <h4 class="stack-card-title">DevOps & Arch</h4>
+            <ul class="stack-items font-tnt">
+              <li><span class="icon">🐳</span> Docker</li>
+              <li><span class="icon">☸</span> Kubernetes</li>
+              <li><span class="icon">🌐</span> REST</li>
+              <li><span class="icon">🧩</span> Microservices</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="portfolio-projects-section">
+      <h3 class="projects-section-cursive">projects in action</h3>
+      <div class="projects-container">
+        
+        <!-- Project 1: E-commerce -->
+        <div class="project-showcase-row frosted-card">
+          <div class="project-image-preview">
+            <img src="assets/ecommerce_preview.png" alt="E-Commerce App Mockup" class="project-preview-img">
+          </div>
+          <div class="project-info">
+            <span class="project-tech-pill font-tnt">SPRING BOOT + REACT + MYSQL</span>
+            <h4 class="showcase-title">E-Commerce Application</h4>
+            <p class="showcase-desc">
+              A comprehensive, end-to-end full stack e-commerce web application featuring user authentication, product catalog search, shopping cart workflow, and secure checkout backend APIs.
+            </p>
+          </div>
+          <div class="project-action-wrapper">
+            <span class="project-btn-disabled">Private Repository</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Tapy Food -->
+        <div class="project-showcase-row frosted-card">
+          <div class="project-image-preview">
+            <img src="assets/tapyfood_screenshot.png" alt="Tapy Food Screenshot" class="project-preview-img">
+          </div>
+          <div class="project-info">
+            <span class="project-tech-pill font-tnt">HTML5 + VANILLA CSS + JS</span>
+            <h4 class="showcase-title">Tapy Food — Street Food App</h4>
+            <p class="showcase-desc">
+              A street food delivery layout with a night-market design system, interactive menus, responsive grids, and smooth micro-animations.
+            </p>
+          </div>
+          <div class="project-action-wrapper">
+            <a href="../css selectors/index.html" class="project-btn-primary" target="_blank">
+              View Project
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Call to action: One developer. Every model. -->
+    <section class="final-cta-section">
+      <div class="final-cta-container">
+        <p class="final-cta-lead">One Developer. Ready to Scale.</p>
+        <p class="final-cta-subtitle">Available for full-time opportunities or robust consulting projects.</p>
+        <a href="#contact" class="btn-primary-outlined">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section-v2">
+      <div class="contact-grid-v2">
+        <div class="contact-text-col">
+          <h3 class="cursive-contact-title">reach out</h3>
+          <p class="contact-desc-text">
+            Drop me a line to discuss integration patterns, cloud infrastructure, backend microservices, or frontend web layouts.
+          </p>
+          <div class="social-links font-tnt">
+            <a href="#" class="social-link-item">GitHub</a>
+            <a href="#" class="social-link-item">LinkedIn</a>
+            <a href="#" class="social-link-item">Email</a>
+          </div>
+        </div>
+
+        <div class="contact-form-col frosted-card">
+          <form id="portfolio-contact-form-v2">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="c-name" class="form-label">Name</label>
+                <input type="text" id="c-name" class="input-field" placeholder="Kavya" required>
+              </div>
+              <div class="form-group">
+                <label for="c-email" class="form-label">Email</label>
+                <input type="email" id="c-email" class="input-field" placeholder="kavya@domain.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="c-message" class="form-label">Message</label>
+              <textarea id="c-message" class="input-field" rows="4" placeholder="Describe your project stacks..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary-outlined" style="align-self: flex-start; cursor: pointer;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <p class="footer-copy">&copy; 2026 Kavya. All rights reserved.</p>
+      <p class="footer-style-tag font-tnt">Styled after Air — sky canvas, frosted glass</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
